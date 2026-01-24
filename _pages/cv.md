@@ -11,35 +11,23 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D, RWTH Aachen University 2026 (expected)
+* M.Sc. in Information Technology and Computer Engineering,  RWTH Aachen University, 2020
+* Dipl. Ing., Ecole Centrale de Lyon, 2020.
+* B. Sc. General Mathematics, Université Claude Bernard Lyon 1, France, 2016
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Since Jan. 2021: Research and Teaching Assistant
+  * RWTH Aachen University
+  * Topic:
+  * Supervisor: Prof. Anke Schmeink, Prof. Yulin Hu
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* Jul. - Dec. 2020: Research Engineer
+  * Univ. Paris-Saclay, CentraleSupelec, CVN, Inria-Opis
+  * Topic:
+  * Supervisor: Emilie Chouzenoux, Laurent Duval
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
 
 Publications
 ======
@@ -61,4 +49,4 @@ Teaching
   
 Service and leadership
 ======
-* Currently signed in to 43 different slack teams
+* XXX
