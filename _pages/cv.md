@@ -31,9 +31,24 @@ Work experience
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+
+<h3>Journal Articles</h3>
+<ol>
+{% for post in site.publications reversed %}
+  {% if post.category == 'manuscripts' %}
+    <li>{{ post.citation }}</li>
+  {% endif %}
+{% endfor %}
+</ol>
+
+<h3>Conference Papers</h3>
+<ol>
+{% for post in site.publications reversed %}
+  {% if post.category == 'conferences' %}
+    <li>{{ post.citation }}</li>
+  {% endif %}
+{% endfor %}
+</ol>
   
 Talks
 ======
