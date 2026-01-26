@@ -36,7 +36,15 @@ Publications
 <ol>
 {% for post in site.publications reversed %}
   {% if post.category == 'manuscripts' %}
-    <li>{{ post.citation }}</li>
+    <li>
+      {{ post.citation }}
+      {% if post.paperurl or post.preprint or post.github %}
+        <br>
+        {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %}
+        {% if post.preprint %}<a href="{{ post.preprint }}">[Preprint]</a>{% endif %}
+        {% if post.github %}<a href="{{ post.github }}">[Code]</a>{% endif %}
+      {% endif %}
+    </li>
   {% endif %}
 {% endfor %}
 </ol>
@@ -45,7 +53,15 @@ Publications
 <ol>
 {% for post in site.publications reversed %}
   {% if post.category == 'conferences' %}
-    <li>{{ post.citation }}</li>
+    <li>
+      {{ post.citation }}
+      {% if post.paperurl or post.preprint or post.github %}
+        <br>
+        {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %}
+        {% if post.preprint %}<a href="{{ post.preprint }}">[Preprint]</a>{% endif %}
+        {% if post.github %}<a href="{{ post.github }}">[Code]</a>{% endif %}
+      {% endif %}
+    </li>
   {% endif %}
 {% endfor %}
 </ol>
