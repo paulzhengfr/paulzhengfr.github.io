@@ -70,9 +70,13 @@ See my [Publications page](/publications/).
   
 Talks
 ======
-  <ul>{% for post in site.talks reversed %}
+<ul>
+<li>fff</li>
+</ul>
+
+  <!-- <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
+  {% endfor %}</ul> -->
   
 Teaching
 ======
@@ -80,6 +84,6 @@ Teaching
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-Service and leadership
+<!-- Service and leadership
 ======
-* XXX
+* XXX -->
