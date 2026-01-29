@@ -15,8 +15,10 @@ author_profile: true
 
 <h3>Journal Articles</h3>
 <ol>
-{% for post in site.publications reversed %}
-  {% if post.category == 'manuscripts' %}
+{% assign manuscripts = site.publications | where: "category", "manuscripts" | sort: "date" | reverse %}
+{% assign first_author_manuscripts = manuscripts | where: "first_author", true %}
+{% assign other_manuscripts = manuscripts | where_exp: "item", "item.first_author != true" %}
+{% for post in first_author_manuscripts %}
     <li>
       {{ post.citation }}
       {% if post.paperurl or post.preprint or post.github %}
@@ -26,14 +28,26 @@ author_profile: true
         {% if post.github %}<a href="{{ post.github }}">[Code]</a>{% endif %}
       {% endif %}
     </li>
-  {% endif %}
+{% endfor %}
+{% for post in other_manuscripts %}
+    <li>
+      {{ post.citation }}
+      {% if post.paperurl or post.preprint or post.github %}
+        <br>
+        {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %}
+        {% if post.preprint %}<a href="{{ post.preprint }}">[Preprint]</a>{% endif %}
+        {% if post.github %}<a href="{{ post.github }}">[Code]</a>{% endif %}
+      {% endif %}
+    </li>
 {% endfor %}
 </ol>
 
 <h3>Conference Papers</h3>
 <ol>
-{% for post in site.publications reversed %}
-  {% if post.category == 'conferences' %}
+{% assign conferences = site.publications | where: "category", "conferences" | sort: "date" | reverse %}
+{% assign first_author_conferences = conferences | where: "first_author", true %}
+{% assign other_conferences = conferences | where_exp: "item", "item.first_author != true" %}
+{% for post in first_author_conferences %}
     <li>
       {{ post.citation }}
       {% if post.paperurl or post.preprint or post.github %}
@@ -43,7 +57,17 @@ author_profile: true
         {% if post.github %}<a href="{{ post.github }}">[Code]</a>{% endif %}
       {% endif %}
     </li>
-  {% endif %}
+{% endfor %}
+{% for post in other_conferences %}
+    <li>
+      {{ post.citation }}
+      {% if post.paperurl or post.preprint or post.github %}
+        <br>
+        {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %}
+        {% if post.preprint %}<a href="{{ post.preprint }}">[Preprint]</a>{% endif %}
+        {% if post.github %}<a href="{{ post.github }}">[Code]</a>{% endif %}
+      {% endif %}
+    </li>
 {% endfor %}
 </ol>
 <!-- {% if site.publication_category %}
