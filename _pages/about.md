@@ -47,5 +47,3 @@ Lycée Henri IV, Paris, France.
   - IEEE Open Journal of Communication Society
   - EURASIP Journal on Communication
 - Conferences Reviewers: IEEE Globecom, IEEE ICC, IEEE WCNC, IEEE PIMRC, IEEE ICASSP, IEEE ISWCS, WSA, IEEE Smart Data, IEEE BlackSeaCom, IEEE iThings, IEEE CCNC, IJCNN, MLSP.
-<!-- - TPC chair
-- Chair EuCAP and ICC  -->
