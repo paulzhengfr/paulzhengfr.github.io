@@ -31,11 +31,7 @@ Work experience
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-
-For a complete list, see my [Publications page](/publications/).
+See my [Publications page](/publications/).
 
 <!-- 
 <h3>Journal Articles</h3>
