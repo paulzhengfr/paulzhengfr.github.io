@@ -15,3 +15,37 @@ From July to December 2020, I was with Univ. Paris-Saclay, CentraleSupelec, CVN,
 My research interests include optimization for federated learning design in wireless networks, ultra-reliable and low-latency communications, and sparse signal processing.
 
 
+# Publications
+See my [Publications page](/publications/).
+
+# Short CV
+- **02.2021 - now**: **Research and Teaching Assistant (PhD student)** at RWTH Aachen University, Chair of Information Theory and Data Analytics, Superviser: Prof. Dr.-Ing. Anke Schmeink.
+- **06.2020 - 12.2020**: **Research Engineer** at OPIS Inria (CVN, Centralesupelec), France. Supervisors: Emilie Chouzenoux, Laurent Duval.
+- **09.2018 - 06.2020**: **M.Sc. Computer Engineering**,
+RWTH Aachen University, Germany,
+Thesis: "Multi-Device Low-Latency IoT Networks with Blind Retransmissions in the Finite Blocklength Regime."
+- **05.2018 - 09.2018**: **Internship**,
+CEA-LIST, France.
+Topic: "Mass spectrometry signal processing for analysis of exhaled breath of patients." Supervisor: Etienne Thévenot
+- **09.2016 - 06.2020**: French Engineering Grande École Degree (**Master and Bachelor of Engineering**),
+Ecole Centrale de Lyon, France.
+- **10.2016 - 06.2017**: **B. Sc. General Mathematics**,
+Université Claude Bernard Lyon 1, France.
+double diplomas program with Ecole Centrale de Lyon.
+- **09.2014 - 07.2016**: **Classe préparatoire MPX**(2 years of preparation for French "Grande Ecole" entrance exams, equivalent to first two years of Bachelor studies),
+Lycée Henri IV, Paris, France.
+
+# Academic Activities
+- Journal Reviewers: 
+  - IEEE JSAC
+  - IEEE TWC
+  - IEEE TSP
+  - IEEE TVT
+  - IEEE TMC
+  - IEEE SPL
+  - Digital Signal Processing
+  - IEEE Open Journal of Communication Society
+  - EURASIP Journal on Communication
+- Conferences Reviewers: IEEE Globecom, IEEE ICC, IEEE WCNC, IEEE PIMRC, IEEE ICASSP, IEEE ISWCS, WSA, IEEE Smart Data, IEEE BlackSeaCom, IEEE iThings, IEEE CCNC, IJCNN, MLSP.
+<!-- - TPC chair
+- Chair EuCAP and ICC  -->
