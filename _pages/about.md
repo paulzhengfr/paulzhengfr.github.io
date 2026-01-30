@@ -15,8 +15,18 @@ From July to December 2020, I was with Univ. Paris-Saclay, CentraleSupelec, CVN,
 My research interests include optimization for federated learning design in wireless networks, ultra-reliable and low-latency communications, and sparse signal processing.
 
 
-# Publications
-See my [Publications page](/publications/).
+# Selected Publications
+{% assign featured_pubs = site.publications | where: "featured", true | sort: "date" | reverse %}
+{% for pub in featured_pubs %}
+- {{ pub.citation }}
+  {% if pub.paperurl or pub.preprint or pub.github %}
+    {% if pub.paperurl %}<a href="{{ pub.paperurl }}">[Paper]</a>{% endif %}
+    {% if pub.preprint %}<a href="{{ pub.preprint }}">[Preprint]</a>{% endif %}
+    {% if pub.github %}<a href="{{ pub.github }}">[Code]</a>{% endif %}
+  {% endif %}
+{% endfor %}
+
+See my [Publications page](/publications/) for the complete list.
 
 # Short CV
 - **02.2021 - now**: **Research and Teaching Assistant (PhD student)** at RWTH Aachen University, Chair of Information Theory and Data Analytics, Superviser: Prof. Dr.-Ing. Anke Schmeink.
