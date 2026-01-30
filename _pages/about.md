@@ -8,10 +8,10 @@ redirect_from:
 ---
 
 # Personal Profile
-I am currently a PhD student at RWTH Aachen University, Germany with the Chair of Information Theory and Data Analytics (Chair INDA) since 2021.
+I am currently a PhD student at RWTH Aachen University, Germany with the Chair of Information Theory and Data Analytics ([Chair INDA](https://www.inda.rwth-aachen.de/)) since 2021.
 I received the M.Sc. degree in information technology and computer engineering from RWTH Aachen University, Aachen, Germany, and the Engineering degree from Ecole Centrale de Lyon, Ecully, France, in 2020. I also hold a B.Sc. degree in General Mathematics from Université Claude Bernard Lyon 1, Villeurbanne, France. 
 
-From July to December 2020, I was with Univ. Paris-Saclay, CentraleSupelec, CVN, Inria-Opis, under the supervision of Emilie Chouzenoux and Laurent Duval (IFPEN). 
+From July to December 2020, I was with Univ. Paris-Saclay, CentraleSupelec, CVN, [Inria-Opis](https://www.inria.fr/en/opis), under the supervision of [Emilie Chouzenoux](https://pages.saclay.inria.fr/emilie.chouzenoux/) and [Laurent Duval](http://www.laurent-duval.eu/) (IFPEN). 
 My research interests include optimization for federated learning design in wireless networks, ultra-reliable and low-latency communications, and sparse signal processing.
 
 
@@ -29,7 +29,7 @@ My research interests include optimization for federated learning design in wire
 See my [Publications page](/publications/) for the complete list.
 
 # Short CV
-- **02.2021 - now**: **Research and Teaching Assistant (PhD student)** at RWTH Aachen University, Chair of Information Theory and Data Analytics, Superviser: Prof. Dr.-Ing. Anke Schmeink.
+- **02.2021 - now**: **Research and Teaching Assistant (PhD student)** at RWTH Aachen University, Chair of Information Theory and Data Analytics, Superviser: Prof. Dr.-Ing. Anke Schmeink and Prof. Dr.-Ing. Yulin Hu.
 - **06.2020 - 12.2020**: **Research Engineer** at OPIS Inria (CVN, Centralesupelec), France. Supervisors: Emilie Chouzenoux, Laurent Duval.
 - **09.2018 - 06.2020**: **M.Sc. Computer Engineering**,
 RWTH Aachen University, Germany,
