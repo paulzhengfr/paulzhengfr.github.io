@@ -42,13 +42,15 @@ Lycée Henri IV, Paris, France.
 
 # Academic Activities
 - Journal Reviewers: 
-  - IEEE JSAC
-  - IEEE TWC
-  - IEEE TSP
-  - IEEE TVT
-  - IEEE TMC
-  - IEEE SPL
+  - IEEE Journal on Selected Areas on Communication
+  - IEEE Transactions on Wireless Communications
+  - IEEE Transactions on Signal Processing
+  - IEEE Transactions on Mobile Computing
+  - IEEE Transactions on Vehicular Technology
+  - IEEE Signal Processing Letter
   - Digital Signal Processing
+  - Knowledge-based Systems
+  - IEEE Transactions on Industrial Informatics
   - IEEE Open Journal of Communication Society
   - EURASIP Journal on Communication
 - Conferences Reviewers: IEEE Globecom, IEEE ICC, IEEE WCNC, IEEE PIMRC, IEEE ICASSP, IEEE ISWCS, WSA, IEEE Smart Data, IEEE BlackSeaCom, IEEE iThings, IEEE CCNC, IJCNN, MLSP.
