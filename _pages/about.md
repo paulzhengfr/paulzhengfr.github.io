@@ -20,6 +20,7 @@ My research interests include optimization for federated learning design in wire
 {% for pub in featured_pubs %}
 - {{ pub.citation }}
   {% if pub.paperurl or pub.preprint or pub.github %}
+    <br>
     {% if pub.paperurl %}<a href="{{ pub.paperurl }}">[Paper]</a>{% endif %}
     {% if pub.preprint %}<a href="{{ pub.preprint }}">[Preprint]</a>{% endif %}
     {% if pub.github %}<a href="{{ pub.github }}">[Code]</a>{% endif %}
