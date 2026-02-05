@@ -41,6 +41,9 @@ double diplomas program with Ecole Centrale de Lyon.
 Lycée Henri IV, Paris, France.
 
 # Academic Activities
+- Conference Session Chairs:
+  - EuCAP 2024
+  - ICC 2025 
 - Journal Reviewers: 
   - IEEE Journal on Selected Areas on Communication
   - IEEE Transactions on Wireless Communications
