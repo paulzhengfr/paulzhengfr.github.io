@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 # Personal Profile
-I am currently a PhD student at RWTH Aachen University, Germany with the Chair of Information Theory and Data Analytics ([Chair INDA](https://www.inda.rwth-aachen.de/)) since 2021 under the supervision of Prof. Dr.-Ing. [Anke Schmeink](https://www.inda.rwth-aachen.de/cms/inda/die-organisationseinheit/team/~bgmvjw/anke-schmeink/?allou=1&lidx=1) and Prof. Dr.-Ing. Yulin Hu.
+I am currently a PhD student at RWTH Aachen University, Germany with the Chair of Information Theory and Data Analytics ([Chair INDA](https://www.inda.rwth-aachen.de/)) since 2021 under the supervision of Prof. Dr.-Ing. [Anke Schmeink](https://www.inda.rwth-aachen.de/cms/inda/die-organisationseinheit/team/~bgmvjw/anke-schmeink/?allou=1&lidx=1) and Prof. Dr.-Ing. [Yulin Hu](https://scholar.google.com/citations?user=vcpbZpcAAAAJ&hl=en).
 I received the M.Sc. degree in information technology and computer engineering from RWTH Aachen University, Aachen, Germany, and the Engineering degree from Ecole Centrale de Lyon, Ecully, France, in 2020. I also hold a B.Sc. degree in General Mathematics from Université Claude Bernard Lyon 1, Villeurbanne, France. 
 
 From July to December 2020, I was with Univ. Paris-Saclay, CentraleSupelec, CVN, [Inria-Opis](https://www.inria.fr/en/opis), under the supervision of [Emilie Chouzenoux](https://pages.saclay.inria.fr/emilie.chouzenoux/) and [Laurent Duval](http://www.laurent-duval.eu/) (IFPEN). 
@@ -24,14 +24,14 @@ My research interests include optimization for federated learning design in wire
 See my [Publications page](/publications/) for the complete list.
 
 # Short CV
-- **02.2021 - now**: **Research and Teaching Assistant (PhD student)** at RWTH Aachen University, Chair of Information Theory and Data Analytics, Superviser: Prof. Dr.-Ing. Anke Schmeink and Prof. Dr.-Ing. Yulin Hu.
-- **06.2020 - 12.2020**: **Research Engineer** at OPIS Inria (CVN, Centralesupelec), France. Supervisors: Emilie Chouzenoux, Laurent Duval.
+- **02.2021 - now**: **Research and Teaching Assistant (PhD student)** at RWTH Aachen University, Chair of Information Theory and Data Analytics, Superviser: Prof. Dr.-Ing. [Anke Schmeink](https://www.inda.rwth-aachen.de/cms/inda/die-organisationseinheit/team/~bgmvjw/anke-schmeink/?allou=1&lidx=1) and Prof. Dr.-Ing. [Yulin Hu](https://scholar.google.com/citations?user=vcpbZpcAAAAJ&hl=en).
+- **06.2020 - 12.2020**: **Research Engineer** at OPIS Inria (CVN, Centralesupelec), France. Supervisors: [Emilie Chouzenoux](https://pages.saclay.inria.fr/emilie.chouzenoux/) and [Laurent Duval](http://www.laurent-duval.eu/).
 - **09.2018 - 06.2020**: **M.Sc. Computer Engineering**,
 RWTH Aachen University, Germany,
 Thesis: "Multi-Device Low-Latency IoT Networks with Blind Retransmissions in the Finite Blocklength Regime."
 - **05.2018 - 09.2018**: **Internship**,
 CEA-LIST, France.
-Topic: "Mass spectrometry signal processing for analysis of exhaled breath of patients." Supervisor: Etienne Thévenot
+Topic: "Mass spectrometry signal processing for analysis of exhaled breath of patients." Supervisor: [Etienne Thévenot](https://scholar.google.com/citations?user=hdVRKokAAAAJ&hl=fr)
 - **09.2016 - 06.2020**: French Engineering Grande École Degree (**Master and Bachelor of Engineering**),
 Ecole Centrale de Lyon, France.
 - **10.2016 - 06.2017**: **B. Sc. General Mathematics**,
@@ -42,8 +42,8 @@ Lycée Henri IV, Paris, France.
 
 # Academic Activities
 - Conference Session Chairs:
-  - EuCAP 2024
   - ICC 2025 
+  - EuCAP 2024
 - Journal Reviewers: 
   - IEEE Journal on Selected Areas on Communication
   - IEEE Transactions on Wireless Communications
