@@ -4,6 +4,6 @@ category: conferences
 date: 2027-01-01
 first_author: true
 featured: true
-citation: 'L. Bielefeld<sup>*</sup>, <b>P. Zheng<sup>*</sup></b>, O. Hanay, Y. Zhu, Y. Hu, and A. Schmeink, "On Signal Peak Power Constraint of Over-the-Air Federated Learning," arXiv:2512.23381, 2025. [Submitted]'
+citation: 'L. Bielefeld<sup>*</sup>, <b>P. Zheng<sup>*</sup></b>, O. Hanay, Y. Zhu, Y. Hu, and A. Schmeink, "On Signal Peak Power Constraint of Over-the-Air Federated Learning,", submitted, 2025.'
 preprint: 'https://arxiv.org/abs/2512.23381'
 ---
