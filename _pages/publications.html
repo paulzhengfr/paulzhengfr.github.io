@@ -6,7 +6,8 @@ author_profile: true
 ---
 
 {% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.
+  </div>
 {% endif %}
 
 {% include base_path %}
@@ -14,6 +15,7 @@ author_profile: true
 <!-- New style rendering if publication categories are defined -->
 
 <h3>Journal Articles</h3>
+
 <ol>
 {% assign manuscripts = site.publications | where: "category", "manuscripts" | sort: "date" | reverse %}
 {% assign first_author_manuscripts = manuscripts | where: "first_author", true %}
@@ -43,6 +45,7 @@ author_profile: true
 </ol>
 
 <h3>Conference Papers</h3>
+<p>(<sup>*</sup> Co first authorship)  </p>
 <ol>
 {% assign conferences = site.publications | where: "category", "conferences" | sort: "date" | reverse %}
 {% assign first_author_conferences = conferences | where: "first_author", true %}
