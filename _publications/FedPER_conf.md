@@ -3,7 +3,7 @@ title: "Federated Learning in Heterogeneous Networks with Unreliable Communicati
 category: conferences
 date: 2021-01-01
 first_author: true
-citation: '<u>P. Zheng</u>, Y. Zhu, Z. Zhang, Y. Hu, and A. Schmeink, "<b>Federated Learning in Heterogeneous Networks with Unreliable Communication</b>," <i><b><span style="color: teal;">2021 IEEE Globecom Workshops (GC Wkshps)</span></i></b>, 2021, pp. 1-6.'
+citation: '<u>P. Zheng</u>, Y. Zhu, Z. Zhang, Y. Hu, and A. Schmeink, "<b>Federated Learning in Heterogeneous Networks with Unreliable Communication</b>," <span class="pub-venue">2021 IEEE Globecom Workshops (GC Wkshps)</span>, 2021, pp. 1-6.'
 paperurl: 'https://doi.org/10.1109/GCWkshps52748.2021.9682052'
 github: "https://github.com/paulzhengfr/FedproxPER"
 ---

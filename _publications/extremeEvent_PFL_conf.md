@@ -3,6 +3,6 @@ title: "Data-driven Extreme Events Modeling for Vehicle Networks by Personalized
 category: conferences
 date: 2022-01-01
 first_author: true
-citation: '<u>P. Zheng</u>, Y. Zhu, Y. Hu, and A. Schmeink, "<b>Data-driven Extreme Events Modeling for Vehicle Networks by Personalized Federated Learning: Invited Paper</b>," <i><b><span style="color: teal;"> International Symposium on Wireless Communication Systems (ISWCS)</span></i></b>, 2022, pp. 1-6.'
+citation: '<u>P. Zheng</u>, Y. Zhu, Y. Hu, and A. Schmeink, "<b>Data-driven Extreme Events Modeling for Vehicle Networks by Personalized Federated Learning: Invited Paper</b>," <span class="pub-venue"> International Symposium on Wireless Communication Systems (ISWCS)</span>, 2022, pp. 1-6.'
 paperurl: 'https://doi.org/10.1109/ISWCS56560.2022.9940393'
 ---

@@ -4,6 +4,6 @@ category: manuscripts
 date: 2025-01-01
 first_author: false
 featured: false
-citation: 'W. Gao, <u>P. Zheng</u>, Y. Hu, L. Xu, and A. Schmeink, <b>Performance Enhancement on Sparse Federated Learning Supported by RIS-Aided Communication in the Finite Blocklength Regime</b>, <i><b><span style="color: teal;">IEEE Transactions on Mobile Computing</span></i></b>, pp. 1-18, 2025.'
+citation: 'W. Gao, <u>P. Zheng</u>, Y. Hu, L. Xu, and A. Schmeink, <b>Performance Enhancement on Sparse Federated Learning Supported by RIS-Aided Communication in the Finite Blocklength Regime</b>, <span class="pub-venue">IEEE Transactions on Mobile Computing</span>, pp. 1-18, 2025.'
 paperurl: 'https://doi.org/10.1109/TMC.2025.3620877'
 ---
