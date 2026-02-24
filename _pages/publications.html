@@ -27,22 +27,24 @@ author_profile: true
 {% for post in first_author_manuscripts %}
     <li>
       {{ post.citation }}
-      {% if post.paperurl or post.preprint or post.github %}
+      {% if post.paperurl or post.preprint or post.github or post.poster %}
         <br>
         {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %}
         {% if post.preprint %}<a href="{{ post.preprint }}">[Preprint]</a>{% endif %}
         {% if post.github %}<a href="{{ post.github }}">[Code]</a>{% endif %}
+        {% if post.poster %}<a href="{{ post.poster }}">[Poster]</a>{% endif %}
       {% endif %}
     </li>
 {% endfor %}
 {% for post in other_manuscripts %}
     <li>
       {{ post.citation }}
-      {% if post.paperurl or post.preprint or post.github %}
+      {% if post.paperurl or post.preprint or post.github or post.poster %}
         <br>
         {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %}
         {% if post.preprint %}<a href="{{ post.preprint }}">[Preprint]</a>{% endif %}
         {% if post.github %}<a href="{{ post.github }}">[Code]</a>{% endif %}
+        {% if post.poster %}<a href="{{ post.poster }}">[Poster]</a>{% endif %}
       {% endif %}
     </li>
 {% endfor %}
@@ -57,22 +59,24 @@ author_profile: true
 {% for post in first_author_conferences %}
     <li>
       {{ post.citation }}
-      {% if post.paperurl or post.preprint or post.github %}
+      {% if post.paperurl or post.preprint or post.github or post.poster %}
         <br>
         {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %}
         {% if post.preprint %}<a href="{{ post.preprint }}">[Preprint]</a>{% endif %}
         {% if post.github %}<a href="{{ post.github }}">[Code]</a>{% endif %}
+        {% if post.poster %}<a href="{{ post.poster }}">[Poster]</a>{% endif %}
       {% endif %}
     </li>
 {% endfor %}
 {% for post in other_conferences %}
     <li>
       {{ post.citation }}
-      {% if post.paperurl or post.preprint or post.github %}
+      {% if post.paperurl or post.preprint or post.github or post.poster %}
         <br>
         {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %}
         {% if post.preprint %}<a href="{{ post.preprint }}">[Preprint]</a>{% endif %}
         {% if post.github %}<a href="{{ post.github }}">[Code]</a>{% endif %}
+        {% if post.poster %}<a href="{{ post.poster }}">[Poster]</a>{% endif %}
       {% endif %}
     </li>
 {% endfor %}
