@@ -4,7 +4,7 @@ category: manuscripts  # or manuscripts
 date: 2025-11-27
 first_author: true
 featured: true
-citation: '<u>P. Zheng</u>, N. Keshtiarast, P. K. Bishoyi, Y. Zhu, Y. Hu, M. Petrova, and A. Schmeink, "<b>Joint Communication Scheduling and Resource Allocation for Distributed Edge Learning: Seamless Integration in Next-Generation Wireless Networks</b>," in <span class="pub-venue">IEEE Transactions on Wireless Communications</span>, vol. 25, pp. 8032-8050, 2026.'
+citation: '<u>P. Zheng</u>, N. Keshtiarast, P. K. Bishoyi, Y. Zhu, Y. Hu, M. Petrova, and A. Schmeink, "<b>Joint Communication Scheduling and Resource Allocation for Distributed Edge Learning: Seamless Integration in Next-Generation Wireless Networks</b>," <span class="pub-venue">IEEE Transactions on Wireless Communications</span>, vol. 25, pp. 8032-8050, 2026.'
 paperurl: 'https://ieeexplore.ieee.org/document/11271121'  # official paper link
 preprint: 'https://arxiv.org/abs/2505.08682'  # preprint link (optional)
 # github: 'https://github.com/...'  # code repository (optional)
