@@ -9,7 +9,7 @@ redirect_from:
 
 # Personal Profile
 I am currently a PhD student at RWTH Aachen University, Germany with the Chair of Information Theory and Data Analytics ([Chair INDA](https://www.inda.rwth-aachen.de/)) since 2021 under the supervision of Prof. Dr.-Ing. [Anke Schmeink](https://www.inda.rwth-aachen.de/cms/inda/die-organisationseinheit/team/~bgmvjw/anke-schmeink/?allou=1&lidx=1) and Prof. Dr.-Ing. [Yulin Hu](https://scholar.google.com/citations?user=vcpbZpcAAAAJ&hl=en).
-I received the M.Sc. degree in information technology and computer engineering from RWTH Aachen University, Aachen, Germany, and the Engineering degree from Ecole Centrale de Lyon, Ecully, France, in 2020. I also hold a B.Sc. degree in General Mathematics from Université Claude Bernard Lyon 1, Villeurbanne, France. 
+I received the M.Sc. degree in information technology and computer engineering from RWTH Aachen University, Germany, and the Engineering degree from Ecole Centrale de Lyon, France, in 2020. I also hold a B.Sc. degree in General Mathematics from Université Claude Bernard Lyon 1, France. 
 
 From July to December 2020, I was with Univ. Paris-Saclay, CentraleSupelec, CVN &amp; [Inria-Opis](https://www.inria.fr/en/opis), under the supervision of [Emilie Chouzenoux](https://pages.saclay.inria.fr/emilie.chouzenoux/) and [Laurent Duval](http://www.laurent-duval.eu/) (IFPEN). 
 My research interests include optimization for federated learning design in wireless networks, ultra-reliable and low-latency communications, and sparse signal processing.
@@ -37,7 +37,7 @@ Ecole Centrale de Lyon, France.
 - **10.2016 - 06.2017**: **B. Sc. General Mathematics**,
 Université Claude Bernard Lyon 1, France.
 double diplomas program with Ecole Centrale de Lyon.
-- **09.2014 - 07.2016**: **Classe préparatoire MPX**(2 years of preparation for French "Grande Ecole" entrance exams, equivalent to first two years of Bachelor studies),
+- **09.2014 - 07.2016**: **Classe préparatoire MPX** (2 years of preparation for French "Grande Ecole" entrance exams, equivalent to first two years of Bachelor studies),
 Lycée Henri IV, Paris, France.
 
 # Academic Activities
