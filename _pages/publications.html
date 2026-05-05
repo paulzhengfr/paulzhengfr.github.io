@@ -20,7 +20,7 @@ author_profile: true
 
 <h3>Journal Articles</h3>
 
-<ol class="pub-list">
+<ol reversed class="pub-list">
 {% assign manuscripts = site.publications | where: "category", "manuscripts" | sort: "date" | reverse %}
 {% assign first_author_manuscripts = manuscripts | where: "first_author", true %}
 {% assign other_manuscripts = manuscripts | where_exp: "item", "item.first_author != true" %}
@@ -52,7 +52,7 @@ author_profile: true
 
 <h3>Conference Papers</h3>
 <p>(<sup>*</sup> Equal contribution)  </p>
-<ol class="pub-list">
+<ol reversed class="pub-list">
 {% assign conferences = site.publications | where: "category", "conferences" | sort: "date" | reverse %}
 {% assign first_author_conferences = conferences | where: "first_author", true %}
 {% assign other_conferences = conferences | where_exp: "item", "item.first_author != true" %}
