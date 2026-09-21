@@ -49,11 +49,15 @@ Lycée Henri IV, Paris, France.
   - IEEE Transactions on Wireless Communications
   - IEEE Transactions on Signal Processing
   - IEEE Transactions on Mobile Computing
+  - IEEE Transactions on Pattern Analysis and Machine Intelligence
   - IEEE Transactions on Vehicular Technology
+  - IEEE Transactions on Industrial Informatics
   - IEEE Signal Processing Letter
   - Digital Signal Processing
   - Knowledge-based Systems
-  - IEEE Transactions on Industrial Informatics
   - IEEE Open Journal of Communication Society
   - EURASIP Journal on Communication
-- Conferences Reviewers: IEEE Globecom, IEEE ICC, IEEE WCNC, IEEE PIMRC, IEEE ICASSP, IEEE ISWCS, WSA, IEEE Smart Data, IEEE BlackSeaCom, IEEE iThings, IEEE CCNC, IJCNN, MLSP.
+- Conferences Reviewers
+  - Communication Conferences: IEEE Globecom, IEEE ICC, IEEE WCNC, IEEE PIMRC, IEEE ISWCS, WSA, IEEE Smart Data, IEEE BlackSeaCom, IEEE iThings, IEEE CCNC
+  - Signal Processing Conferences: IEEE ICASSP, MLSP
+  - Machine Learning Conferences: IJCNN, ACL Rolling Review (2026)
