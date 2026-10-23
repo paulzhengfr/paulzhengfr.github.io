@@ -17,9 +17,11 @@ My research interests include optimization for federated learning design in wire
 
 # Selected Publications
 {% assign featured_pubs = site.publications | where: "featured", true | sort: "date" | reverse %}
+<ul>
 {% for pub in featured_pubs %}
-- <span style="font-size: smaller">{{ pub.citation }}{% if pub.paperurl or pub.preprint or pub.github or pub.poster %}<br>{% if pub.paperurl %}<a href="{{ pub.paperurl }}">[Paper]</a>{% endif %}{% if pub.preprint %}<a href="{{ pub.preprint }}">[Preprint]</a>{% endif %}{% if pub.github %}<a href="{{ pub.github }}">[Code]</a>{% endif %}{% endif %}{% if pub.poster %}<a href="{{ post.poster }}">[Poster]</a>{% endif %}</span>
+<li style="font-size: smaller; margin-bottom: 0.25em">{{ pub.citation }}{% if pub.paperurl or pub.preprint or pub.github or pub.poster %}<br>{% if pub.paperurl %}<a href="{{ pub.paperurl }}">[Paper]</a>{% endif %}{% if pub.preprint %}<a href="{{ pub.preprint }}">[Preprint]</a>{% endif %}{% if pub.github %}<a href="{{ pub.github }}">[Code]</a>{% endif %}{% endif %}{% if pub.poster %}<a href="{{ post.poster }}">[Poster]</a>{% endif %}</li>
 {% endfor %}
+</ul>
 
 See my [Publications page](/publications/) for the complete list.
 
