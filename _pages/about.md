@@ -17,6 +17,10 @@ My research interests include optimization for federated learning design in wire
 
 # Selected Publications
 {% assign featured_pubs = site.publications | where: "featured", true | sort: "date" | reverse %}
+{% comment %}Set accepted: false on pending papers to place them last; omit it or set true after acceptance.{% endcomment %}
+{% assign accepted_pubs = featured_pubs | where_exp: "pub", "pub.accepted != false" %}
+{% assign pending_pubs = featured_pubs | where: "accepted", false %}
+{% assign featured_pubs = accepted_pubs | concat: pending_pubs %}
 <ul>
 {% for pub in featured_pubs %}
 <li style="font-size: smaller; margin-bottom: 0.25em">{{ pub.citation }}{% if pub.paperurl or pub.preprint or pub.github or pub.poster %}<br>{% if pub.paperurl %}<a href="{{ pub.paperurl }}">[Paper]</a>{% endif %}{% if pub.preprint %}<a href="{{ pub.preprint }}">[Preprint]</a>{% endif %}{% if pub.github %}<a href="{{ pub.github }}">[Code]</a>{% endif %}{% endif %}{% if pub.poster %}<a href="{{ post.poster }}">[Poster]</a>{% endif %}</li>
