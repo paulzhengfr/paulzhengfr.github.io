@@ -17,9 +17,11 @@ My research interests include optimization for federated learning design in wire
 
 # Selected Publications
 {% assign featured_pubs = site.publications | where: "featured", true | sort: "date" | reverse %}
+<ul>
 {% for pub in featured_pubs %}
-- {{ pub.citation }}{% if pub.paperurl or pub.preprint or pub.github or pub.poster %}<br>{% if pub.paperurl %}<a href="{{ pub.paperurl }}">[Paper]</a>{% endif %}{% if pub.preprint %}<a href="{{ pub.preprint }}">[Preprint]</a>{% endif %}{% if pub.github %}<a href="{{ pub.github }}">[Code]</a>{% endif %}{% endif %}{% if pub.poster %}<a href="{{ post.poster }}">[Poster]</a>{% endif %}
+<li style="font-size: smaller; margin-bottom: 0.25em">{{ pub.citation }}{% if pub.paperurl or pub.preprint or pub.github or pub.poster %}<br>{% if pub.paperurl %}<a href="{{ pub.paperurl }}">[Paper]</a>{% endif %}{% if pub.preprint %}<a href="{{ pub.preprint }}">[Preprint]</a>{% endif %}{% if pub.github %}<a href="{{ pub.github }}">[Code]</a>{% endif %}{% endif %}{% if pub.poster %}<a href="{{ post.poster }}">[Poster]</a>{% endif %}</li>
 {% endfor %}
+</ul>
 
 See my [Publications page](/publications/) for the complete list.
 
@@ -49,11 +51,15 @@ Lycée Henri IV, Paris, France.
   - IEEE Transactions on Wireless Communications
   - IEEE Transactions on Signal Processing
   - IEEE Transactions on Mobile Computing
+  - IEEE Transactions on Pattern Analysis and Machine Intelligence
   - IEEE Transactions on Vehicular Technology
+  - IEEE Transactions on Industrial Informatics
   - IEEE Signal Processing Letter
   - Digital Signal Processing
   - Knowledge-based Systems
-  - IEEE Transactions on Industrial Informatics
   - IEEE Open Journal of Communication Society
   - EURASIP Journal on Communication
-- Conferences Reviewers: IEEE Globecom, IEEE ICC, IEEE WCNC, IEEE PIMRC, IEEE ICASSP, IEEE ISWCS, WSA, IEEE Smart Data, IEEE BlackSeaCom, IEEE iThings, IEEE CCNC, IJCNN, MLSP.
+- Conferences Reviewers
+  - Communication Conferences: IEEE Globecom, IEEE ICC, IEEE WCNC, IEEE PIMRC, IEEE ISWCS, WSA, IEEE Smart Data, IEEE BlackSeaCom, IEEE iThings, IEEE CCNC
+  - Signal Processing Conferences: IEEE ICASSP, MLSP
+  - Machine Learning Conferences: IJCNN, ACL Rolling Review (2026)
