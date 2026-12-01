@@ -53,10 +53,12 @@ Lycée Henri IV, Paris, France.
 - Journal Reviewers: 
   - IEEE Journal on Selected Areas on Communication
   - IEEE Transactions on Wireless Communications
+  - IEEE Transactions on Communications
   - IEEE Transactions on Signal Processing
   - IEEE Transactions on Mobile Computing
   - IEEE Transactions on Pattern Analysis and Machine Intelligence
   - IEEE Transactions on Vehicular Technology
+  - IEEE Transactions on Network Science and Engineering
   - IEEE Transactions on Industrial Informatics
   - IEEE Signal Processing Letter
   - Digital Signal Processing
